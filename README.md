@@ -10,8 +10,23 @@
 </p>
 
 <p align="center">
-  <code>macOS 14.0+</code> • <code>Swift 5.9 / 6.0</code> • <code>Apple Silicon & Intel</code> • <code>MIT License</code>
+  <code>macOS 14.0+</code> • <code>Swift 5.9 / 6.0</code> • <code>Apple Silicon & Intel</code> • <code>GNU GPLv3 License</code>
 </p>
+
+---
+
+## ⚡ Quick Install (Homebrew)
+
+Install SmartDiskCleaner with a single command via Homebrew:
+
+```bash
+brew install --cask pgsamila/tap/smartdiskcleaner
+```
+
+To update in the future:
+```bash
+brew upgrade --cask smartdiskcleaner
+```
 
 ---
 
@@ -180,7 +195,7 @@ Contributions are welcome! If there is a developer tool, language cache, or pack
 
 ## 📄 License
 
-Distributed under the **MIT License**. See `LICENSE` for more information.
+Distributed under the **GNU GPLv3 License**. See `LICENSE` for more information.
 
 ---
 
